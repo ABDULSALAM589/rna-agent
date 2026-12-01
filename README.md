@@ -43,7 +43,7 @@ local supervisor → private Kaggle prediction kernel
 ## Clone and install
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone https://github.com/ABDULSALAM589/rna-agent.git
 cd rna-agent
 python3 -m venv .venv
 source .venv/bin/activate
