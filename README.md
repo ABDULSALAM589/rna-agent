@@ -54,6 +54,23 @@ python scripts/init_db.py
 
 Edit `.env` and provide a Groq key/model if LLM synthesis is desired. Never commit `.env`; it is ignored by Git. The checked-in `.env.example` contains placeholders only.
 
+### Optional Kaggle execution
+
+For remote prediction/evaluation, install the optional Kaggle dependencies:
+
+```bash
+pip install -r requirements-remote.txt
+```
+
+Then fill these values in your local `.env` (never commit them):
+
+```dotenv
+KAGGLE_USERNAME=your-kaggle-username
+KAGGLE_API_TOKEN=your-kaggle-token
+```
+
+`KAGGLE_KEY` is supported for older Kaggle tokens; new `KGAT_...` tokens belong in `KAGGLE_API_TOKEN`. Configure the per-model runtime values shown in `.env.example` only when those private Kaggle datasets are available.
+
 ## Run locally
 
 Start the API in one terminal:
