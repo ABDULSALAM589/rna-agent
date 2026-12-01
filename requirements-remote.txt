@@ -1,0 +1,3 @@
+# Optional official Kaggle CLI for hybrid GPU/TPU execution.
+-r requirements-phase2.txt
+kaggle>=1.7,<2

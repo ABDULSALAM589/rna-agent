@@ -1,0 +1,15 @@
+[server]
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#38BDF8"
+backgroundColor = "#07111F"
+secondaryBackgroundColor = "#101F33"
+textColor = "#EEF7FF"
+font = "sans serif"
+baseRadius = "medium"
+buttonRadius = "medium"
